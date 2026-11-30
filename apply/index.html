@@ -364,6 +364,7 @@ form.onsubmit=async e=>{
   if(!nameOk()){nmErr.hidden=false;nmIn.scrollIntoView({block:"center",behavior:"smooth"});return;}
   if(!phoneOk()){showPhErr();ph.scrollIntoView({block:"center",behavior:"smooth"});return;}
   if(!data.name||!data.level||!data.districts||!data.times){err.textContent=T[lang].errReq;return;}
+  try{window.clarity&&(clarity("event","gonder_tiklandi"),clarity("upgrade","gonder_tiklandi"))}catch(_){}try{window.gtag&&gtag("event","gonder_tiklandi",{transport_type:"beacon"})}catch(_){}
   btn.disabled=true;btn.textContent=T[lang].sending;
   try{
     await fetch(ENDPOINT,{method:"POST",mode:"no-cors",body:new URLSearchParams(data)});
@@ -386,5 +387,7 @@ function done(x){try{localStorage.setItem(K,x)}catch(e){}el.hidden=true;if(x==="
 document.getElementById("ckA").onclick=function(){done("1")};document.getElementById("ckD").onclick=function(){done("0")};
 document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("[data-l]"))setTimeout(txt,0)});
 setTimeout(function(){txt();el.hidden=false},600)})();</script>
+<script>try{window.clarity&&clarity('upgrade','apply_sayfasi')}catch(e){}
+document.addEventListener('focusin',function h(e){if(!e.target.closest||!e.target.closest('form'))return;document.removeEventListener('focusin',h);try{window.clarity&&clarity('event','form_basladi')}catch(_){}try{window.gtag&&gtag('event','form_basladi',{transport_type:'beacon'})}catch(_){}});</script>
 </body>
 </html>

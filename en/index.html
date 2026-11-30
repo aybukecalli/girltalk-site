@@ -494,5 +494,9 @@ function done(x){try{localStorage.setItem(K,x)}catch(e){}el.hidden=true;if(x==="
 document.getElementById("ckA").onclick=function(){done("1")};document.getElementById("ckD").onclick=function(){done("0")};
 document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("[data-l]"))setTimeout(txt,0)});
 setTimeout(function(){txt();el.hidden=false},600)})();</script>
+<script>(function(){function c(){try{window.clarity&&clarity.apply(null,arguments)}catch(e){}}
+function g(n){try{window.gtag&&gtag('event',n,{transport_type:'beacon'})}catch(e){}}
+var q=document.querySelector('summary[data-t="q2"]');if(q)q.parentNode.addEventListener('toggle',function(){if(this.open){c('event','fiyat_goruldu');c('upgrade','fiyat_goruldu');g('fiyat_goruldu')}});
+document.querySelectorAll('a[href*="apply/"]').forEach(function(a){a.addEventListener('click',function(){c('event','katil_tikladi');c('upgrade','katil_tikladi');g('katil_tikladi')})})})();</script>
 </body>
 </html>
