@@ -7,7 +7,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Girl Talk İzmir · Join the Community</title>
-<meta name="description" content="Join the Girl Talk community for free and get the details of our English speaking events in İzmir the moment they're out.">
+<meta name="description" content="Join our girls-only English speaking community in İzmir and hear about upcoming events first.">
 <link rel="icon" type="image/png" href="/basvuru/favicon.png?v=13">
 <link rel="apple-touch-icon" href="/basvuru/apple-touch-icon.png?v=13">
 <link rel="alternate" hreflang="tr" href="https://www.girltalk.com.tr/apply/">
@@ -21,7 +21,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Girl Talk İzmir">
 <meta property="og:title" content="Join the Community · Girl Talk İzmir">
-<meta property="og:description" content="Join the Girl Talk community for free and get the details of our English speaking events in İzmir the moment they're out.">
+<meta property="og:description" content="Join our girls-only English speaking community in İzmir and hear about upcoming events first.">
 <meta property="og:image" content="https://www.girltalk.com.tr/basvuru/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="keywords" content="English speaking club İzmir, English conversation club İzmir, practice English İzmir, English speaking events İzmir">
@@ -80,6 +80,8 @@ input::placeholder{color:rgba(30,18,20,.36)}
 .free{font-size:14px;line-height:1.5;margin-top:16px}
 .kvkk{font-size:11px;line-height:1.4;color:var(--label2);text-align:center;margin-top:10px}
 .chips .wide{grid-column:1/-1}
+.pinfo{margin:8px 0 0;padding:12px 14px 13px;border-radius:20px;background:linear-gradient(135deg,rgba(255,255,255,.62),rgba(255,255,255,.32));-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 1px rgba(255,255,255,.5),0 10px 30px -14px rgba(64,21,34,.25);text-align:center;font:400 13.5px/1.45 var(--sys);color:rgba(30,18,20,.62)}.pinfo b{font-weight:600;font-size:14px;color:#13804B}
+
 .chips:has(input[name=times]) span{white-space:normal}
 .kvkk a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .kvtext{margin-bottom:8px;font-size:12.5px;line-height:1.5;color:var(--muted);margin-top:8px}
@@ -210,8 +212,8 @@ input:-webkit-autofill,input:-webkit-autofill:hover,input:-webkit-autofill:focus
       <span class="hint" data-t="phHint"></span>
       <div class="segc" role="tablist"><button type="button" role="tab" class="on" data-v="num" data-t="cNum"></button><button type="button" role="tab" data-v="user"><span data-t="cUserA"></span> <span class="nw" data-t="cUserB"></span></button></div>
       <div class="tel" id="telBox"><select id="cc" aria-label="Country code"></select><input type="tel" id="phone" data-clarity-mask="true" name="phone" autocomplete="tel-national" inputmode="tel" placeholder="5XX XXX XX XX"></div>
-      <p class="ferr" id="phErr" data-t="errPhone" hidden></p>
       <input type="text" id="wauser" data-clarity-mask="true" autocapitalize="off" autocorrect="off" spellcheck="false" data-ph="uPh" hidden>
+      <p class="ferr" id="phErr" data-t="errPhone" hidden></p>
       <button type="button" class="info uonly" aria-expanded="false" aria-controls="phInfo"><span data-t="phLink"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
       <div class="infoWrap uonly" id="phInfo"><p class="infoBox" data-t="phInfo"></p></div>
     </div>
@@ -248,6 +250,7 @@ input:-webkit-autofill,input:-webkit-autofill:hover,input:-webkit-autofill:focus
 
     <p class="err" id="err" role="alert"></p>
 
+    <p class="pinfo" data-h="pinfo"></p>
     <div class="cta"><div class="cta-bar"><button class="send" type="submit" data-t="send"></button></div></div>
   </form>
 </div>
@@ -272,7 +275,7 @@ const T = {
   level:"İngilizce seviyen nedir?",l1:"Başlangıç",l2:"Orta",l3:"İleri",l4:"Ana dilim",multi:"İstediğin kadar seçebilirsin.",
   districts:"Hangi semtlerdeki etkinliklere katılmak isterdin?",times:"Hangi günler sana uyar?",
   t1:"Pzt–Per akşam",t5:"Cuma akşam",t2:"Cumartesi akşam",t3:"Pazar akşam",t0:"Gündüz",any:"Fark etmez",
-  freeB:"Ücretsiz",openN:"Açılış gecesi topluluğa özel ve ücretsiz. 12 kişilik 🤍",anl:"Siteyi geliştirmek için anonim kullanım verisi toplanır (Microsoft Clarity, Google Analytics).",freeH:"Girl Talk topluluğuna katıl",freeTag:"Ücretsiz katılım",free:"İzmir'de sadece kızlardan oluşan İngilizce konuşma topluluğumuza katılarak etkinlik detaylarından haberdar ol 🤍",kvkkA:"Kişisel verilerin ",kvkkLink:"KVKK aydınlatma metni",kvkkB:" kapsamında işlenir.",
+  freeB:"Ücretsiz",pinfo:"<b>Topluluğa başvuru ücretsiz</b><br>Etkinlik bileti sınırlı süreliğine indirimli 350 TL",openN:"Açılış gecesi topluluğa özel ve ücretsiz. 12 kişilik 🤍",anl:"Siteyi geliştirmek için anonim kullanım verisi toplanır (Microsoft Clarity, Google Analytics).",freeH:"Girl Talk topluluğuna katıl",freeTag:"Ücretsiz katılım",free:"İzmir'de sadece kızlardan oluşan İngilizce konuşma topluluğumuza katılarak etkinlik detaylarından haberdar ol 🤍",kvkkA:"Kişisel verilerin ",kvkkLink:"KVKK aydınlatma metni",kvkkB:" kapsamında işlenir.",
   kvkkText:"Girl Talk İzmir olarak ad soyad, WhatsApp numarası veya kullanıcı adı, İngilizce seviyesi, semt ve zaman tercihlerini; başvurunu değerlendirmek, sadece kızlardan oluşan topluluğun güvenliğini sağlamak, seni WhatsApp topluluğumuza eklemek ve etkinlik planlamak amacıyla, talep ettiğin hizmeti sunmak için (KVKK m.5/2-c) işliyoruz. Veriler Google Sheets üzerinde saklanır (yurt dışında bulunan sunucular), üçüncü kişilerle paylaşılmaz ve en fazla 2 yıl tutulur. KVKK m.11 kapsamındaki haklarını kullanmak veya verilerinin silinmesini istemek için Instagram @girltalkizmir hesabımıza yazabilirsin. Siteyi geliştirmek ve reklamlarımızı ölçmek için çerezler (Google Analytics, Microsoft Clarity, Meta Pixel) kullanılır.",
   send:"Topluluğa katıl",sending:"Gönderiliyor…",errName:"Lütfen adını ve soyadını yaz.",errUser:"Kullanıcı adını kontrol eder misin? En az 3 karakter olmalı.",errPhone:"Numaranı kontrol eder misin? 5XX XXX XX XX şeklinde 10 hane olmalı.",errReq:"Lütfen tüm alanları doldur, en az bir semt ve bir zaman seç.",errNet:"Bir sorun oldu, tekrar dener misin?",
   home:"Anasayfaya dön",hi:n=>`Hoş geldin${n?", "+n:""} 🤍`,doneText:"Artık Girl Talk'un bir parçasısın. En kısa süre içinde seni WhatsApp topluluğumuza ekleyeceğiz. Etkinliklerimizi orada duyuracağız, görüşmek üzere 🤍",ig:"Instagram'da bizi takip et"},
@@ -282,7 +285,7 @@ const T = {
   level:"What’s your English level?",l1:"Beginner",l2:"Intermediate",l3:"Advanced",l4:"Native",multi:"Choose as many as you like.",
   districts:"Where would you like to join events?",times:"Which days work for you?",
   t1:"Mon–Thu evening",t5:"Friday evening",t2:"Saturday evening",t3:"Sunday evening",t0:"Daytime",any:"No preference",
-  freeB:"Free",openN:"Our opening night is free and exclusive to the community. 12 spots 🤍",anl:"We collect anonymous usage data to improve the site (Microsoft Clarity, Google Analytics).",freeH:"Join the Girl Talk community",freeTag:"Free to join",free:"Join our girls-only English speaking community in İzmir and hear about upcoming events first 🤍",kvkkA:"Your data is processed as described in our ",kvkkLink:"KVKK privacy notice",kvkkB:".",
+  freeB:"Free",pinfo:"<b>Applying to the community is free</b><br>Event tickets at a limited-time 350 TL",openN:"Our opening night is free and exclusive to the community. 12 spots 🤍",anl:"We collect anonymous usage data to improve the site (Microsoft Clarity, Google Analytics).",freeH:"Join the Girl Talk community",freeTag:"Free to join",free:"Join our girls-only English speaking community in İzmir and hear about upcoming events first 🤍",kvkkA:"Your data is processed as described in our ",kvkkLink:"KVKK privacy notice",kvkkB:".",
   kvkkText:"Girl Talk İzmir processes your name, WhatsApp number or username, English level, area and time preferences, to provide the service you request (KVKK Art. 5/2-c): to review your application, keep our women-only community safe, add you to our WhatsApp community and plan events. Data is stored in Google Sheets (servers located abroad), is never shared with third parties and is kept for up to 2 years. To exercise your rights under Turkish data protection law (KVKK Art. 11) or to request deletion, message us on Instagram @girltalkizmir. Cookies (Google Analytics, Microsoft Clarity, Meta Pixel) are used to improve the site and measure our ads.",
   send:"Join the community",sending:"Sending…",errName:"Please enter your first and last name.",errUser:"Your username needs at least 3 characters.",errPhone:"Please check your number. Turkish numbers have 10 digits: 5XX XXX XX XX.",errReq:"Please fill in every field and pick at least one area and one time.",errNet:"Something went wrong, please try again.",
   home:"Back to home",hi:n=>`Welcome${n?", "+n:""} 🤍`,doneText:"You’re officially part of Girl Talk. We’ll add you to our WhatsApp community as soon as possible. Our events are announced there. See you soon 🤍",ig:"Follow us on Instagram"}
@@ -331,7 +334,7 @@ let lang="en";
 try{lang=localStorage.getItem("gt-lang")||lang}catch(e){}
 function setLang(l){
   lang=l;document.documentElement.lang=l;
-  document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=T[l][el.dataset.t]});
+  document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=T[l][el.dataset.t]});document.querySelectorAll("[data-h]").forEach(el=>{el.innerHTML=T[l][el.dataset.h]});
   document.querySelectorAll("[data-ph]").forEach(el=>{el.placeholder=T[l][el.dataset.ph]});
     document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.l===l));
   try{localStorage.setItem("gt-lang",l)}catch(e){}
@@ -388,6 +391,7 @@ document.getElementById("ckA").onclick=function(){done("1")};document.getElement
 document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("[data-l]"))setTimeout(txt,0)});
 setTimeout(function(){txt();el.hidden=false},600)})();</script>
 <script>try{window.clarity&&clarity('upgrade','apply_sayfasi')}catch(e){}
+(function(){var el=document.querySelector('.pinfo');if(!el||!window.IntersectionObserver)return;var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();try{window.clarity&&clarity('event','fiyat_form_goruldu')}catch(_){}try{window.gtag&&gtag('event','fiyat_form_goruldu',{transport_type:'beacon'})}catch(_){}}},{threshold:.6});io.observe(el)})();
 document.addEventListener('focusin',function h(e){if(!e.target.closest||!e.target.closest('form'))return;document.removeEventListener('focusin',h);try{window.clarity&&clarity('event','form_basladi')}catch(_){}try{window.gtag&&gtag('event','form_basladi',{transport_type:'beacon'})}catch(_){}});</script>
 </body>
 </html>
