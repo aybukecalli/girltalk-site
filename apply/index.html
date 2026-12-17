@@ -456,7 +456,7 @@ form.addEventListener("input",ready);
 document.querySelectorAll(".segc button").forEach(b=>b.addEventListener("click",()=>{tick();ready();}));
 ready();
 
-const SH=()=>form.classList.contains("shopen");function openSheet(){form.classList.add("shopen");ready();}function closeSheet(){form.classList.remove("shopen");ready();}
+const SH=()=>form.classList.contains("shopen");function openSheet(){form.classList.add("shopen");ready();try{const n=form.elements.name;if(!n.value)n.focus({preventScroll:true});}catch(_){}}function closeSheet(){form.classList.remove("shopen");ready();}
 document.querySelector(".sh-bg").onclick=closeSheet;document.querySelector(".grab").onclick=closeSheet;
 form.onsubmit=async e=>{
   e.preventDefault();err.textContent="";if(!SH()){openSheet();return;}
