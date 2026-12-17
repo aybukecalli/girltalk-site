@@ -268,7 +268,7 @@ input:-webkit-autofill,input:-webkit-autofill:hover,input:-webkit-autofill:focus
 .rows .avl{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:13px;color:var(--label2)}
 .rows .av{display:flex}.rows .av i{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font:600 11px/1 var(--sys);font-style:normal;color:var(--bordo);background:linear-gradient(180deg,#F1D3DC,#D9A9B8);box-shadow:0 0 0 2px #FBEFF2}
 .rows .av i+i{margin-left:-7px}.rows .av i:nth-child(2){background:linear-gradient(180deg,#EAD9BE,#C6A46A)}.rows .av i:nth-child(3){background:var(--bordo);color:var(--ivory)}
-</style>
+input::-webkit-contacts-auto-fill-button,input::-webkit-credentials-auto-fill-button{visibility:hidden;display:none!important;pointer-events:none;position:absolute;right:0}</style>
 <script>(()=>{try{const k="gt-src";if(sessionStorage.getItem(k))return;const q=new URLSearchParams(location.search);const r=document.referrer&&!document.referrer.includes(location.host)?document.referrer:"";sessionStorage.setItem(k,JSON.stringify({s:q.get("utm_source")||"",m:q.get("utm_medium")||"",c:q.get("utm_campaign")||"",r}))}catch(e){}})();</script>
 <!-- Microsoft Clarity -->
 <script>window.gtClarity=function(){(function(c,l,a,r,i,t,y){if(i==="CLARITY_ID"||c.gtClarityOn)return;c.gtClarityOn=1;c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","ziqaf3akik")};</script>
@@ -289,7 +289,7 @@ input:-webkit-autofill,input:-webkit-autofill:hover,input:-webkit-autofill:focus
     <div class="card">
       <label class="q" for="name" data-t="name"></label>
       <span class="hint" data-t="nameHint"></span>
-      <div class="namebox"><input type="text" id="name" data-clarity-mask="true" name="name" autocomplete="name" data-ph="namePh" required><i class="caret"></i></div>
+      <div class="namebox"><input autocomplete="off" type="text" id="name" data-clarity-mask="true" name="name" data-ph="namePh" required><i class="caret"></i></div>
       <p class="ferr" id="nmErr" data-t="errName" hidden></p>
     </div>
 
@@ -297,8 +297,8 @@ input:-webkit-autofill,input:-webkit-autofill:hover,input:-webkit-autofill:focus
       <label class="q" for="phone" data-t="phone"></label>
       <span class="hint" data-t="phHint"></span>
       <div class="segc" role="tablist"><button type="button" role="tab" class="on" data-v="num" data-t="cNum"></button><button type="button" role="tab" data-v="user"><span data-t="cUserA"></span> <span class="nw" data-t="cUserB"></span></button></div>
-      <div class="tel" id="telBox"><select id="cc" aria-label="Country code"></select><input type="tel" id="phone" data-clarity-mask="true" name="phone" autocomplete="tel-national" inputmode="tel" placeholder="5XX XXX XX XX"></div>
-      <input type="text" id="wauser" data-clarity-mask="true" autocapitalize="off" autocorrect="off" spellcheck="false" data-ph="uPh" hidden>
+      <div class="tel" id="telBox"><select id="cc" aria-label="Country code"></select><input autocomplete="off" type="tel" id="phone" data-clarity-mask="true" name="phone" inputmode="tel" placeholder="5XX XXX XX XX"></div>
+      <input autocomplete="off" type="text" id="wauser" data-clarity-mask="true" autocapitalize="off" autocorrect="off" spellcheck="false" data-ph="uPh" hidden>
       <p class="ferr" id="phErr" data-t="errPhone" hidden></p>
       <button type="button" class="info uonly" aria-expanded="false" aria-controls="phInfo"><span data-t="phLink"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
       <div class="infoWrap uonly" id="phInfo"><p class="infoBox" data-t="phInfo"></p></div>
@@ -318,7 +318,7 @@ input:-webkit-autofill,input:-webkit-autofill:hover,input:-webkit-autofill:focus
 
       </div>
     </div></div>
-    <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input autocomplete="off" class="hp" type="text" name="website" tabindex="-1" aria-hidden="true">
 
 
     <p class="err" id="err" role="alert"></p>

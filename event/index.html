@@ -167,7 +167,7 @@ input:-webkit-autofill,input:-webkit-autofill:hover,input:-webkit-autofill:focus
 .fbh strong{white-space:nowrap;font-size:clamp(12.5px,3.8vw,15px)}@media (max-width:400px){.fbh{gap:6px}}
 
 .openN{margin:10px 0 0!important;padding-top:10px;border-top:1px solid rgba(64,21,34,.08);font:600 13px/1.4 var(--sys)!important;color:var(--bordo)!important;white-space:normal!important}
-</style>
+input::-webkit-contacts-auto-fill-button,input::-webkit-credentials-auto-fill-button{visibility:hidden;display:none!important;pointer-events:none;position:absolute;right:0}</style>
 <style>
 .ev{margin-bottom:28px;border-radius:24px;overflow:hidden;background:linear-gradient(135deg,rgba(255,255,255,.62),rgba(255,255,255,.32));-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 1px rgba(255,255,255,.5),0 10px 30px -14px rgba(64,21,34,.25)}
 .ev img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
@@ -246,12 +246,12 @@ input:-webkit-autofill,input:-webkit-autofill:hover,input:-webkit-autofill:focus
 <div class="card in" id="namecard">
       <label class="q" for="name" data-t="name"></label>
       <span class="hint" data-t="hint"></span>
-      <div class="namebox"><input type="text" id="name" name="name" autocomplete="name" data-clarity-mask="true"><i class="caret"></i></div>
+      <div class="namebox"><input autocomplete="off" type="text" id="name" name="name" data-clarity-mask="true"><i class="caret"></i></div>
       <p class="ferr" id="nmErr" data-t="err" hidden></p>
     </div>
       </div>
     </div>
-    <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input autocomplete="off" class="hp" type="text" name="website" tabindex="-1" aria-hidden="true">
     <p class="err" id="err" role="alert"></p>
     <div class="cta"><div class="cta-bar"><button class="send" type="submit" data-t="send"></button></div></div>
   </form>
@@ -266,8 +266,8 @@ input:-webkit-autofill,input:-webkit-autofill:hover,input:-webkit-autofill:focus
 // Rezervasyon Apps Script web app URL'si (kurulumdan sonra buraya yapıştırılır):
 const RSVP = "https://script.google.com/macros/s/AKfycbxsIJb2TFObrTLpQi3jMabLf_Lf7ZOhjBExS3f9_8IA44CJgiIYpkYqxnUE4CKXmfeY/exec";
 const T={
-tr:{desc:"İzmir Alsancak'ta sadece kızlardan oluşan İngilizce konuşma etkinliğimize davetlisin 🤍",f1:"Ücretsiz deneme etkinliğidir.",f2:"Kontenjan sınırlıdır.",f3:"Girişte isim kontrolü yapılır.",cnt:(n,c)=>n+" / "+c+" kişi yerini ayırdı",full:"Kontenjan doldu",date:"24 Aralık Perşembe",map:"Harita",name:"Adın soyadın ne?",hint:"Başvurudaki adını ve soyadını yaz.",ph:"Adın ve soyadın",err:"Lütfen adını ve soyadını yaz.",send:"Yerimi ayırt",sendFull:"Kontenjan doldu",sending:"Gönderiliyor…",net:"Bağlantı sorunu oldu, lütfen tekrar dene.",doneT:n=>"Katılımın onaylandı, "+n+" 🤍",doneP:"24 Aralık Perşembe, 20:00\nGörüşmek üzere.",doneN:"Gelemeyeceksen önceden haber ver, yerini başka birine açalım.",home:"Ana sayfaya dön",open:c=>c+" kişiyle sınırlı",lvl:"A2’den C2’ye her seviye",others:"ve diğerleri yerini ayırdı",others3:"yerini ayırdı",ago:m=>"Son katılım "+(m<60?m+" dk":Math.floor(m/60)+" saat")+" önce",fullMsg:"Bu etkinliğin kontenjanı doldu. Sonraki etkinlikleri WhatsApp'tan paylaşacağız 🤍"},
-en:{desc:"You're invited to our girls-only English speaking event in Alsancak, İzmir 🤍",f1:"This is a free trial event.",f2:"Seats are limited.",f3:"Names are checked at the door.",cnt:(n,c)=>n+" / "+c+" spots taken",full:"Fully booked",date:"Thursday, 24 December",map:"Map",name:"What’s your full name?",hint:"Use the same name you applied with.",ph:"Your first and last name",err:"Please enter your first and last name.",send:"Save my spot",sendFull:"Fully booked",sending:"Sending…",net:"Connection problem, please try again.",doneT:n=>"You're going, "+n+" 🤍",doneP:"Thursday, 24 December, 8 pm\nSee you soon.",doneN:"Can’t make it? Let us know early so we can offer your spot to someone else.",home:"Back to home",open:c=>"Limited to "+c+" spots",lvl:"All levels welcome, A2–C2",others:"and others saved their spot",others3:"saved their spot",ago:m=>"Last booked "+(m<60?m+" min":Math.floor(m/60)+" h")+" ago",fullMsg:"This event is fully booked. We'll share the next events on WhatsApp 🤍"}};
+tr:{desc:"İzmir Alsancak'ta sadece kızlardan oluşan İngilizce konuşma etkinliğimize davetlisin 🤍",f1:"Ücretsiz deneme etkinliğidir.",f2:"Kontenjan sınırlıdır.",f3:"Girişte isim kontrolü yapılır.",cnt:(n,c)=>n+" / "+c+" kişi yerini ayırdı",full:"Kontenjan doldu",date:"24 Aralık Perşembe",map:"Harita",name:"Adın soyadın ne?",hint:"Başvurudaki adını ve soyadını yaz.",ph:"Adın ve soyadın",err:"Lütfen adını ve soyadını yaz.",send:"Yerimi ayırt",sendFull:"Kontenjan doldu",sending:"Gönderiliyor…",net:"Bağlantı sorunu oldu, lütfen tekrar dene.",doneT:n=>"Talebini aldık, "+n+" 🤍",doneP:"24 Aralık Perşembe, 20:00\nGörüşmek üzere.",doneN:"Gelemeyeceksen önceden haber ver, yerini başka birine açalım.",home:"Ana sayfaya dön",open:c=>c+" kişiyle sınırlı",lvl:"A2’den C2’ye her seviye",others:"ve diğerleri yerini ayırdı",others3:"yerini ayırdı",ago:m=>"Son katılım "+(m<60?m+" dk":Math.floor(m/60)+" saat")+" önce",fullMsg:"Bu etkinliğin kontenjanı doldu. Sonraki etkinlikleri WhatsApp'tan paylaşacağız 🤍"},
+en:{desc:"You're invited to our girls-only English speaking event in Alsancak, İzmir 🤍",f1:"This is a free trial event.",f2:"Seats are limited.",f3:"Names are checked at the door.",cnt:(n,c)=>n+" / "+c+" spots taken",full:"Fully booked",date:"Thursday, 24 December",map:"Map",name:"What’s your full name?",hint:"Use the same name you applied with.",ph:"Your first and last name",err:"Please enter your first and last name.",send:"Save my spot",sendFull:"Fully booked",sending:"Sending…",net:"Connection problem, please try again.",doneT:n=>"We got your request, "+n+" 🤍",doneP:"Thursday, 24 December, 8 pm\nSee you soon.",doneN:"Can’t make it? Let us know early so we can offer your spot to someone else.",home:"Back to home",open:c=>"Limited to "+c+" spots",lvl:"All levels welcome, A2–C2",others:"and others saved their spot",others3:"saved their spot",ago:m=>"Last booked "+(m<60?m+" min":Math.floor(m/60)+" h")+" ago",fullMsg:"This event is fully booked. We'll share the next events on WhatsApp 🤍"}};
 const form=document.getElementById("form"),btn=form.querySelector(".send"),nmIn=document.getElementById("name"),nmErr=document.getElementById("nmErr"),err=document.getElementById("err"),cnt=document.getElementById("cnt");
 let L=(localStorage.getItem("gt-lang")||(navigator.language||"tr")).slice(0,2)==="en"?"en":"tr",st={count:0,cap:0,full:false},busy=false;
 const RM=matchMedia("(prefers-reduced-motion:reduce)").matches;let shown=0,animated=false;
