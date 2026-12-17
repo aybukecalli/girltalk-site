@@ -297,7 +297,7 @@ function nameOk(){const w=nmIn.value.trim().split(/\s+/).filter(x=>x.replace(/[^
 function ready(){btn.classList.toggle("ready",nameOk()&&!st.full);btn.disabled=st.full;}
 nmIn.addEventListener("blur",()=>{nmErr.hidden=!nmIn.value.trim()||nameOk();});
 nmIn.addEventListener("input",()=>{if(!nmErr.hidden&&nameOk())nmErr.hidden=true;ready();});
-let doneName="";function done(n){doneName=n;document.getElementById("doneT").textContent=T[L].doneT(n);document.getElementById("done").style.display="flex";}
+let doneName="";function done(n){n=String(n||"");n=n.charAt(0).toLocaleUpperCase("tr")+n.slice(1);doneName=n;document.getElementById("doneT").textContent=T[L].doneT(n);document.getElementById("done").style.display="flex";}
 // SAYAÇ ELLE: sadece Aybüke sohbette sayı verince değişir. count = kişi sayısı, ini = gerçek baş harfler (en az 3), full = kontenjan doldu.
 const MANUAL={count:3,cap:20,full:false,ini:["A","C","E"]};
 function load(){st={count:MANUAL.count,cap:MANUAL.cap,full:MANUAL.full,last:0,ini:MANUAL.ini.slice(0,3)};paint();}

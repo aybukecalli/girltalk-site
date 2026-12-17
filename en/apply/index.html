@@ -470,7 +470,7 @@ form.onsubmit=async e=>{
   btn.disabled=true;btn.textContent=T[lang].sending;
   try{
     await fetch(ENDPOINT,{method:"POST",mode:"no-cors",body:new URLSearchParams(data)});
-    document.getElementById("doneTitle").textContent=T[lang].hi(data.name.split(/\s+/)[0]);if(/yakında/.test(data.event)){const dp=document.querySelector("#done p");dp&&(dp.textContent=T[lang].doneSoonT(data.event.split(" · ")[0]));}
+    document.getElementById("doneTitle").textContent=T[lang].hi(((s)=>s.charAt(0).toLocaleUpperCase("tr")+s.slice(1))(data.name.split(/\s+/)[0]));if(/yakında/.test(data.event)){const dp=document.querySelector("#done p");dp&&(dp.textContent=T[lang].doneSoonT(data.event.split(" · ")[0]));}
     closeSheet();document.getElementById("done").style.display="flex";celebrate();try{window.clarity&&clarity("event","basvuru_gonderildi")}catch(e){}try{window.gtag&&gtag("event","basvuru_gonderildi")}catch(e){}try{window.fbq&&fbq("track","Lead")}catch(e){}
   }catch(x){err.textContent=T[lang].errNet;btn.disabled=false;btn.textContent=T[lang].send;}
 };
