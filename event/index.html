@@ -167,7 +167,19 @@ input:-webkit-autofill,input:-webkit-autofill:hover,input:-webkit-autofill:focus
 .fbh strong{white-space:nowrap;font-size:clamp(12.5px,3.8vw,15px)}@media (max-width:400px){.fbh{gap:6px}}
 
 .openN{margin:10px 0 0!important;padding-top:10px;border-top:1px solid rgba(64,21,34,.08);font:600 13px/1.4 var(--sys)!important;color:var(--bordo)!important;white-space:normal!important}
-input::-webkit-contacts-auto-fill-button,input::-webkit-credentials-auto-fill-button{visibility:hidden;display:none!important;pointer-events:none;position:absolute;right:0}</style>
+input::-webkit-contacts-auto-fill-button,input::-webkit-credentials-auto-fill-button{visibility:hidden;display:none!important;pointer-events:none;position:absolute;right:0}.tabs{display:flex;gap:4px;margin:10px 10px 0;padding:4px;border-radius:99px;background:rgba(64,21,34,.06)}
+.tabs label{flex:1;min-width:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.tabs input{position:absolute;opacity:0;pointer-events:none}
+.tabs span{display:flex;align-items:center;justify-content:center;height:36px;border-radius:99px;font:500 14px/1 var(--sys);color:var(--label2);transition:background .25s,color .25s,box-shadow .25s}
+.tabs input:checked+span{background:#fff;color:var(--label);font-weight:600;box-shadow:0 4px 14px -6px rgba(64,21,34,.3)}
+.sb-pill{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:99px;background:rgba(255,255,255,.75);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);font:600 15px/1 var(--sys);color:var(--bordo,#401522);box-shadow:inset 0 0 0 .5px #fff,0 6px 18px -10px rgba(64,21,34,.35)}
+.sb-pill i{width:7px;height:7px;border-radius:50%;background:#C6A46A;box-shadow:0 0 0 4px rgba(198,164,106,.22);animation:sbGlow 2.8s ease-in-out infinite}
+@keyframes sbGlow{50%{box-shadow:0 0 0 6px rgba(198,164,106,.08);opacity:.75}}
+.sb-pill i{animation:none}
+.soonbox{display:none;place-items:center;min-height:300px;padding:24px}
+.soonmode .soonbox{display:grid}
+.soonmode .ev>:not(.tabs):not(.soonbox),.soonmode #namecard,.soonmode .send,.soonmode .cta,.soonmode #fullmsg{display:none!important}
+</style>
 <style>
 .ev{margin-bottom:28px;border-radius:24px;overflow:hidden;background:linear-gradient(135deg,rgba(255,255,255,.62),rgba(255,255,255,.32));-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 1px rgba(255,255,255,.5),0 10px 30px -14px rgba(64,21,34,.25)}
 .ev img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
@@ -233,6 +245,8 @@ input::-webkit-contacts-auto-fill-button,input::-webkit-credentials-auto-fill-bu
   </div></header>
   <form id="form" novalidate>
     <div class="ev">
+      <div class="tabs" id="evtabs"><label><input type="radio" name="dst" value="a" checked><span>Alsancak</span></label><label><input type="radio" name="dst" value="k"><span>Karşıyaka</span></label><label><input type="radio" name="dst" value="b"><span>Bornova</span></label></div>
+      <div class="soonbox"><span class="sb-pill"><i></i><span data-t="soon"></span></span></div>
       <img src="/etkinlik/mekan.jpg" alt="Make Me Joi, Alsancak">
       <div class="evd"><h1 class="evt">English Speaking Event</h1><p data-t="desc"></p>
         <ul class="facts"><li><svg viewBox="0 0 24 24"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a3 3 0 0 0 0 6v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a3 3 0 0 0 0-6z"/><path d="M14 5v2M14 11v2M14 17v2"/></svg><span data-t="f1"></span></li><li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16c.6-1.6 1.8-2.4 3.2-2.4s2.6.8 3.2 2.4M15 10h3.5M15 13.5h3.5"/></svg><span data-t="f3"></span></li></ul></div>
@@ -266,8 +280,8 @@ input::-webkit-contacts-auto-fill-button,input::-webkit-credentials-auto-fill-bu
 // Rezervasyon Apps Script web app URL'si (kurulumdan sonra buraya yapıştırılır):
 const RSVP = "https://script.google.com/macros/s/AKfycbxsIJb2TFObrTLpQi3jMabLf_Lf7ZOhjBExS3f9_8IA44CJgiIYpkYqxnUE4CKXmfeY/exec";
 const T={
-tr:{desc:"İzmir Alsancak'ta sadece kızlardan oluşan İngilizce konuşma etkinliğimize davetlisin 🤍",f1:"Ücretsiz deneme etkinliğidir.",f2:"Kontenjan sınırlıdır.",f3:"Girişte isim kontrolü yapılır.",cnt:(n,c)=>n+" / "+c+" kişi yerini ayırdı",full:"Kontenjan doldu",date:"24 Aralık Perşembe",map:"Harita",name:"Adın soyadın ne?",hint:"Başvurudaki adını ve soyadını yaz.",ph:"Adın ve soyadın",err:"Lütfen adını ve soyadını yaz.",send:"Yerini ayır",sendFull:"Kontenjan doldu",sending:"Gönderiliyor…",net:"Bağlantı sorunu oldu, lütfen tekrar dene.",doneT:n=>"Talebini aldık, "+n+" 🤍",doneP:"24 Aralık Perşembe, 20:00\nGörüşmek üzere.",doneN:"Gelemeyeceksen önceden haber ver, yerini başka birine açalım.",home:"Ana sayfaya dön",open:c=>"Sınırlı katılım",lvl:"A2’den C2’ye her seviye",others:"ve diğerleri yerini ayırdı",others3:"yerini ayırdı",ago:m=>"Son katılım "+(m<60?m+" dk":Math.floor(m/60)+" saat")+" önce",fullMsg:"Bu etkinliğin kontenjanı doldu. Sonraki etkinlikleri WhatsApp'tan paylaşacağız 🤍"},
-en:{desc:"You're invited to our girls-only English speaking event in Alsancak, İzmir 🤍",f1:"This is a free trial event.",f2:"Seats are limited.",f3:"We’ll check names at the door.",cnt:(n,c)=>n+" / "+c+" spots taken",full:"Fully booked",date:"Thursday, 24 December",map:"Map",name:"What’s your full name?",hint:"Use the same name you applied with.",ph:"Your first and last name",err:"Please enter your first and last name.",send:"Save your spot",sendFull:"Fully booked",sending:"Sending…",net:"Connection problem, please try again.",doneT:n=>"We got your request, "+n+" 🤍",doneP:"Thursday, 24 December, 8 pm\nSee you soon.",doneN:"Can’t make it? Let us know early so we can offer your spot to someone else.",home:"Back to home",open:c=>"Limited spots",lvl:"All levels welcome, A2–C2",others:"and others saved their spot",others3:"saved their spot",ago:m=>"Last booked "+(m<60?m+" min":Math.floor(m/60)+" h")+" ago",fullMsg:"This event is fully booked. We'll share the next events on WhatsApp 🤍"}};
+tr:{desc:"İzmir Alsancak'ta sadece kızlardan oluşan İngilizce konuşma etkinliğimize davetlisin 🤍",f1:"Ücretsiz deneme etkinliği",f2:"Kontenjan sınırlıdır.",f3:"Girişte isim teyidi",cnt:(n,c)=>n+" / "+c+" kişi yerini ayırdı",full:"Kontenjan doldu",soon:"Yakında",date:"24 Aralık Perşembe",map:"Harita",name:"Adın soyadın ne?",hint:"Başvurudaki adını ve soyadını yaz.",ph:"Adın ve soyadın",err:"Lütfen adını ve soyadını yaz.",send:"Yerini ayır",sendFull:"Kontenjan doldu",sending:"Gönderiliyor…",net:"Bağlantı sorunu oldu, lütfen tekrar dene.",doneT:n=>"Talebini aldık, "+n+" 🤍",doneP:"24 Aralık Perşembe, 20:00\nGörüşmek üzere.",doneN:"Gelemeyeceksen önceden haber ver, yerini başka birine açalım.",home:"Ana sayfaya dön",open:c=>"Sınırlı katılım",lvl:"A2’den C2’ye her seviye",others:"ve diğerleri yerini ayırdı",others3:"yerini ayırdı",ago:m=>"Son katılım "+(m<60?m+" dk":Math.floor(m/60)+" saat")+" önce",fullMsg:"Bu etkinliğin kontenjanı doldu. Sonraki etkinlikleri WhatsApp'tan paylaşacağız 🤍"},
+en:{desc:"You're invited to our girls-only English speaking event in Alsancak, İzmir 🤍",f1:"Free trial event",f2:"Seats are limited.",f3:"Name check on arrival",cnt:(n,c)=>n+" / "+c+" spots taken",full:"Fully booked",soon:"Coming soon",date:"Thursday, 24 December",map:"Map",name:"What’s your full name?",hint:"Use the same name you applied with.",ph:"Your first and last name",err:"Please enter your first and last name.",send:"Save your spot",sendFull:"Fully booked",sending:"Sending…",net:"Connection problem, please try again.",doneT:n=>"We got your request, "+n+" 🤍",doneP:"Thursday, 24 December, 8 pm\nSee you soon.",doneN:"Can’t make it? Let us know early so we can offer your spot to someone else.",home:"Back to home",open:c=>"Limited spots",lvl:"All levels welcome, A2–C2",others:"and others saved their spot",others3:"saved their spot",ago:m=>"Last booked "+(m<60?m+" min":Math.floor(m/60)+" h")+" ago",fullMsg:"This event is fully booked. We'll share the next events on WhatsApp 🤍"}};
 const form=document.getElementById("form"),btn=form.querySelector(".send"),nmIn=document.getElementById("name"),nmErr=document.getElementById("nmErr"),err=document.getElementById("err"),cnt=document.getElementById("cnt");
 let L=(localStorage.getItem("gt-lang")||(navigator.language||"tr")).slice(0,2)==="en"?"en":"tr",st={count:0,cap:0,full:false},busy=false;
 const RM=matchMedia("(prefers-reduced-motion:reduce)").matches;let shown=0,animated=false;
@@ -312,6 +326,7 @@ form.addEventListener("submit",async e=>{e.preventDefault();err.textContent="";
   localStorage.setItem("gt-rsvp-2412",name);done(name.split(" ")[0]);}
  catch(x){err.textContent=T[L].net;btn.textContent=T[L].send;}
  busy=false;});
+document.getElementById("evtabs").addEventListener("change",e=>{form.classList.toggle("soonmode",e.target.value!=="a");});
 paint();load();
 const prev=localStorage.getItem("gt-rsvp-2412");if(prev)done(prev.split(" ")[0]);
 </script>
