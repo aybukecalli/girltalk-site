@@ -280,8 +280,8 @@ input::-webkit-contacts-auto-fill-button,input::-webkit-credentials-auto-fill-bu
 // Rezervasyon Apps Script web app URL'si (kurulumdan sonra buraya yapıştırılır):
 const RSVP = "https://script.google.com/macros/s/AKfycbxsIJb2TFObrTLpQi3jMabLf_Lf7ZOhjBExS3f9_8IA44CJgiIYpkYqxnUE4CKXmfeY/exec";
 const T={
-tr:{desc:"İzmir Alsancak'ta sadece kızlardan oluşan İngilizce konuşma etkinliğimize davetlisin 🤍",f1:"Ücretsiz deneme etkinliği",f2:"Kontenjan sınırlıdır.",f3:"Girişte isim teyidi",cnt:(n,c)=>n+" / "+c+" kişi yerini ayırdı",full:"Kontenjan doldu",soon:"Yakında",date:"24 Aralık Perşembe",map:"Harita",name:"Adın soyadın ne?",hint:"Başvurudaki adını ve soyadını yaz.",ph:"Adın ve soyadın",err:"Lütfen adını ve soyadını yaz.",send:"Yerini ayır",sendFull:"Kontenjan doldu",sending:"Gönderiliyor…",net:"Bağlantı sorunu oldu, lütfen tekrar dene.",doneT:n=>"Talebini aldık, "+n+" 🤍",doneP:"24 Aralık Perşembe, 20:00\nGörüşmek üzere.",doneN:"Gelemeyeceksen önceden haber ver, yerini başka birine açalım.",home:"Ana sayfaya dön",open:c=>"Sınırlı katılım",fast:"Son 1 yer",lvl:"A2’den C2’ye her seviye",others:"ve diğerleri yerini ayırdı",others3:"yerini ayırdı",ago:m=>"Son katılım "+(m<60?m+" dk":Math.floor(m/60)+" saat")+" önce",fullMsg:"Bu etkinliğin kontenjanı doldu. Sonraki etkinlikleri WhatsApp'tan paylaşacağız 🤍"},
-en:{desc:"You're invited to our girls-only English speaking event in Alsancak, İzmir 🤍",f1:"Free trial event",f2:"Seats are limited.",f3:"Name check on arrival",cnt:(n,c)=>n+" / "+c+" spots taken",full:"Fully booked",soon:"Coming soon",date:"Thursday, 24 December",map:"Map",name:"What’s your full name?",hint:"Use the same name you applied with.",ph:"Your first and last name",err:"Please enter your first and last name.",send:"Save your spot",sendFull:"Fully booked",sending:"Sending…",net:"Connection problem, please try again.",doneT:n=>"We got your request, "+n+" 🤍",doneP:"Thursday, 24 December, 8 pm\nSee you soon.",doneN:"Can’t make it? Let us know early so we can offer your spot to someone else.",home:"Back to home",open:c=>"Limited spots",fast:"Last spot left",lvl:"All levels, A2–C2",others:"and others saved their spot",others3:"saved their spot",ago:m=>"Last booked "+(m<60?m+" min":Math.floor(m/60)+" h")+" ago",fullMsg:"This event is fully booked. We'll share the next events on WhatsApp 🤍"}};
+tr:{desc:"İzmir Alsancak'ta sadece kızlardan oluşan İngilizce konuşma etkinliğimize davetlisin 🤍",f1:"Ücretsiz deneme etkinliği",f2:"Kontenjan sınırlıdır.",f3:"Girişte isim teyidi",cnt:(n,c)=>n+" / "+c+" kişi yerini ayırdı",full:"Kontenjan doldu",soon:"Yakında",date:"24 Aralık Perşembe",map:"Harita",name:"Adın soyadın ne?",hint:"Başvurudaki adını ve soyadını yaz.",ph:"Adın ve soyadın",err:"Lütfen adını ve soyadını yaz.",send:"Yedek listeye katıl",sendFull:"Kontenjan doldu",sending:"Gönderiliyor…",net:"Bağlantı sorunu oldu, lütfen tekrar dene.",doneT:n=>"Talebini aldık, "+n+" 🤍",doneB:"24 Aralık Perşembe, 20:00\nGörüşmek üzere.",doneTB:n=>"Talebini aldık, "+n+" 🤍",doneP:"Yedek listedesin. Yer açılırsa haber vereceğiz.",doneN:"",home:"Ana sayfaya dön",open:c=>"Sınırlı katılım",fast:"Doldu",lvl:"A2’den C2’ye her seviye",others:"ve diğerleri yerini ayırdı",others3:"yerini ayırdı",ago:m=>"Son katılım "+(m<60?m+" dk":Math.floor(m/60)+" saat")+" önce",fullMsg:"Bu etkinliğin kontenjanı doldu. Sonraki etkinlikleri WhatsApp'tan paylaşacağız 🤍"},
+en:{desc:"You're invited to our girls-only English speaking event in Alsancak, İzmir 🤍",f1:"Free trial event",f2:"Seats are limited.",f3:"Name check on arrival",cnt:(n,c)=>n+" / "+c+" spots taken",full:"Fully booked",soon:"Coming soon",date:"Thursday, 24 December",map:"Map",name:"What’s your full name?",hint:"Use the same name you applied with.",ph:"Your first and last name",err:"Please enter your first and last name.",send:"Join the waitlist",sendFull:"Fully booked",sending:"Sending…",net:"Connection problem, please try again.",doneT:n=>"Thanks, "+n+" 🤍",doneB:"Thursday, 24 December, 8 pm\nSee you soon.",doneTB:n=>"We got your request, "+n+" 🤍",doneP:"You’re on the waitlist. If a spot opens up, we’ll let you know.",doneN:"",home:"Back to home",open:c=>"Limited spots",fast:"Full",lvl:"All levels, A2–C2",others:"and others saved their spot",others3:"saved their spot",ago:m=>"Last booked "+(m<60?m+" min":Math.floor(m/60)+" h")+" ago",fullMsg:"This event is fully booked. We'll share the next events on WhatsApp 🤍"}};
 const form=document.getElementById("form"),btn=form.querySelector(".send"),nmIn=document.getElementById("name"),nmErr=document.getElementById("nmErr"),err=document.getElementById("err"),cnt=document.getElementById("cnt");
 let L=(localStorage.getItem("gt-lang")||(navigator.language||"tr")).slice(0,2)==="en"?"en":"tr",st={count:0,cap:0,full:false},busy=false;
 const RM=matchMedia("(prefers-reduced-motion:reduce)").matches;let shown=0,animated=false;
@@ -300,7 +300,7 @@ function showCount(){social();const bw=document.getElementById("barw");bw.hidden
  animated=true;setPT(0);requestAnimationFrame(()=>requestAnimationFrame(()=>{pb.style.width=w;pb.classList.add("sh");}));
  const t0=performance.now(),D=900;(function f(t){const k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,3);shown=Math.round(to*e);setPT(shown);if(k<1)requestAnimationFrame(f);})(t0);}
 function tick(){st.count++;st.full=st.count>=st.cap;st.last=Date.now();const pt=document.getElementById("pt");animated=true;showCount();if(!RM){pt.classList.remove("bump");void pt.offsetWidth;pt.classList.add("bump");}}
-function paint(){document.documentElement.lang=L;if(doneName)document.getElementById("doneT").textContent=T[L].doneT(doneName);document.querySelectorAll("[data-t]").forEach(el=>{const v=T[L][el.dataset.t];if(typeof v==="string")el.textContent=v;});
+function paint(){document.documentElement.lang=L;if(doneName)document.getElementById("doneT").textContent=T[L][booked?"doneTB":"doneT"](doneName);document.querySelectorAll("[data-t]").forEach(el=>{const v=T[L][el.dataset.t];if(typeof v==="string")el.textContent=v;});
  nmIn.placeholder=T[L].ph;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.l===L));
  if(st.cap){document.getElementById("prog").hidden=false;showCount();}
  if(st.full)btn.textContent=T[L].sendFull;
@@ -311,7 +311,7 @@ function nameOk(){const w=nmIn.value.trim().split(/\s+/).filter(x=>x.replace(/[^
 function ready(){btn.classList.toggle("ready",nameOk()&&!st.full);btn.disabled=st.full;}
 nmIn.addEventListener("blur",()=>{nmErr.hidden=!nmIn.value.trim()||nameOk();});
 nmIn.addEventListener("input",()=>{if(!nmErr.hidden&&nameOk())nmErr.hidden=true;ready();});
-let doneName="";function done(n){n=String(n||"");n=n.charAt(0).toLocaleUpperCase("tr")+n.slice(1);doneName=n;document.getElementById("doneT").textContent=T[L].doneT(n);document.getElementById("done").style.display="flex";}
+let doneName="",booked=false;function done(n){n=String(n||"");n=n.charAt(0).toLocaleUpperCase("tr")+n.slice(1);doneName=n;document.getElementById("doneT").textContent=T[L][booked?"doneTB":"doneT"](n);document.getElementById("done").style.display="flex";}
 // SAYAÇ ELLE: sadece Aybüke sohbette sayı verince değişir. count = kişi sayısı, ini = gerçek baş harfler (en az 3), full = kontenjan doldu.
 const MANUAL={count:16,cap:20,full:false,ini:["A","C","E"]};
 function load(){st={count:MANUAL.count,cap:MANUAL.cap,full:MANUAL.full,last:0,ini:MANUAL.ini.slice(0,3)};paint();}
@@ -323,12 +323,12 @@ form.addEventListener("submit",async e=>{e.preventDefault();err.textContent="";
   try{const r=await fetch(RSVP,{method:"POST",body});const j=await r.json();ok=!!j.ok;}
   catch(c){await fetch(RSVP,{method:"POST",mode:"no-cors",body});}
   if(!ok)throw new Error("save");
-  localStorage.setItem("gt-rsvp-2412",name);done(name.split(" ")[0]);}
+  localStorage.setItem("gt-wait-2412",name);done(name.split(" ")[0]);}
  catch(x){err.textContent=T[L].net;btn.textContent=T[L].send;}
  busy=false;});
 document.getElementById("evtabs").addEventListener("change",e=>{form.classList.toggle("soonmode",e.target.value!=="a");});
 paint();load();
-const prev=localStorage.getItem("gt-rsvp-2412");if(prev)done(prev.split(" ")[0]);
+const prev=localStorage.getItem("gt-rsvp-2412"),wait=localStorage.getItem("gt-wait-2412");if(prev){booked=true;document.querySelector("#done p").dataset.t="doneB";paint();done(prev.split(" ")[0]);}else if(wait)done(wait.split(" ")[0]);
 </script>
 </body>
 </html>
