@@ -1,0 +1,154 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><title>Girl Talk</title>
+<link rel="icon" type="image/png" href="/basvuru/favicon.png?v=13">
+<style>
+:root{--bg:#F7E8EC;--bordo:#401522;--ivory:#F5EEE8;--gold:#C6A46A;--pink:#D9A9B8;--ink:#1E1214;--muted:rgba(30,18,20,.62);--line:rgba(30,18,20,.12);--sys:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+html,body{background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--sys);-webkit-font-smoothing:antialiased;min-height:100%}
+.wrap{max-width:480px;margin:0 auto;padding:16px 20px 110px;min-height:100vh;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;align-items:center;height:44px;margin-bottom:22px}
+.logo{width:88px;height:auto}.meta{font:500 13px var(--sys);color:var(--muted)}
+.segc{display:grid;grid-template-columns:1fr 1fr;background:rgba(30,18,20,.07);border-radius:12px;padding:3px;margin-bottom:18px}
+.segc button{height:36px;border:0;background:none;border-radius:9px;font:500 14px/1 var(--sys);color:var(--muted)}
+.segc button.on{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(30,18,20,.12)}
+.glass{border-radius:26px;padding:26px 22px;background:linear-gradient(135deg,rgba(255,255,255,.72),rgba(255,255,255,.42));-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 1px rgba(255,255,255,.5),0 14px 34px -16px rgba(64,21,34,.3);flex:1;display:flex;flex-direction:column;animation:up .45s both}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.n{font:600 13px var(--sys);color:var(--bordo);opacity:.75;margin-bottom:12px}
+.q{font:600 24px/1.32 var(--sys);letter-spacing:-.02em;color:var(--bordo)}
+.w{background:rgba(217,169,184,.38);border-radius:8px;padding:0 4px;margin:0 -1px;box-decoration-break:clone;-webkit-box-decoration-break:clone;position:relative;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.w .g{display:none;position:absolute;left:-4px;background:var(--bordo);color:var(--ivory);font:500 13px/1 var(--sys);padding:8px 11px;border-radius:10px;white-space:nowrap;z-index:2}
+.w.open{background:rgba(217,169,184,.35);border-radius:6px}.w.open .g{display:block}.w .g{bottom:auto;top:auto;bottom:calc(100% + 10px);background:rgba(255,255,255,.92);color:var(--ink);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);font:500 15px/1 var(--sys);padding:11px 14px;border-radius:14px;box-shadow:0 12px 30px -8px rgba(30,18,20,.35),0 0 0 .5px rgba(30,18,20,.08);animation:pop .18s ease-out}.w .g::after{content:"";position:absolute;left:18px;top:100%;border:7px solid transparent;border-top-color:rgba(255,255,255,.92)}@keyframes pop{from{opacity:0;transform:scale(.92) translateY(4px)}to{opacity:1;transform:none}}.gl{display:inline-block;margin-top:18px;padding:9px 14px;border-radius:99px;background:var(--bordo);color:var(--ivory);font:500 14px var(--sys)}
+.hint{margin-top:auto;padding-top:18px;font-size:14px;color:var(--muted)}
+.c{text-align:center}
+.ring{position:relative;width:220px;height:220px;margin:4px auto 22px}
+.ring svg{transform:rotate(-90deg)}.ring .t{position:absolute;inset:0;display:grid;place-items:center;font:300 52px var(--sys);color:var(--bordo);font-variant-numeric:tabular-nums}
+.big{font:600 30px/1.2 var(--sys);letter-spacing:-.02em;color:var(--bordo)}
+.sub{color:var(--muted);margin-top:10px}
+.na{animation:none}.pinkc{background:linear-gradient(135deg,rgba(217,169,184,.85),rgba(217,169,184,.6));justify-content:center}
+.cta{position:fixed;left:0;right:0;bottom:0;padding:16px 20px calc(16px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 70%,rgba(247,232,236,0))}
+.cta button{display:block;width:100%;max-width:440px;height:56px;margin:0 auto;background:var(--bordo);color:var(--ivory);border:0;border-radius:99px;font:600 16px/1 var(--sys);box-shadow:0 10px 24px -12px rgba(64,21,34,.6)}
+.cta button:active{transform:scale(.98)}
+
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;background:radial-gradient(40% 35% at 15% 20%,rgba(217,169,184,.9),transparent 70%),radial-gradient(35% 30% at 85% 35%,rgba(198,164,106,.45),transparent 70%),radial-gradient(45% 40% at 60% 90%,rgba(64,21,34,.28),transparent 70%),#F7E8EC;filter:blur(10px)}
+html,body{background:transparent}
+.top{position:sticky;top:10px;z-index:5;height:52px;padding:0 8px 0 16px;border-radius:99px;background:rgba(255,255,255,.38);-webkit-backdrop-filter:blur(30px) saturate(200%);backdrop-filter:blur(30px) saturate(200%);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 0 .5px rgba(255,255,255,.7),0 8px 24px -10px rgba(64,21,34,.25)}
+.meta{background:rgba(64,21,34,.08);padding:7px 12px;border-radius:99px;color:var(--bordo);font-weight:600}
+.segc{border-radius:99px;background:rgba(255,255,255,.35);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 .5px rgba(255,255,255,.6)}
+.segc button{border-radius:99px;height:38px}
+.glass{flex:0 0 auto;border-radius:34px;padding:28px 24px 26px;background:rgba(255,255,255,.7);box-shadow:inset 0 1.5px 0 rgba(255,255,255,1),inset 0 0 0 .5px rgba(255,255,255,.8),0 24px 48px -24px rgba(64,21,34,.35)}
+.q{font-size:28px;line-height:1.22;letter-spacing:-.025em}
+.hint{margin-top:0;padding-top:22px}
+.pinkc{flex:1;background:rgba(217,169,184,.5)}
+.cta{background:none}
+.cta button{height:58px;background:rgba(64,21,34,.86);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 14px 30px -12px rgba(64,21,34,.7)}
+.ring .t{font-weight:200;font-size:58px}
+.bgv{position:fixed;inset:-6px;object-fit:cover;filter:blur(1px);z-index:-2;background:url(bg.jpg) center/cover}.bgt{position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(247,232,236,.1),rgba(247,232,236,.25))}
+.ql{display:flex;flex-direction:column;gap:8px;text-align:left}.ql div{background:rgba(255,255,255,.6);border-radius:16px;padding:12px 14px;font:600 16px/1.3 var(--sys);color:var(--bordo);box-shadow:0 0 0 .5px rgba(30,18,20,.06)}.ring.sm{width:150px;height:150px}
+.meta:empty{display:none}
+.idea{margin-top:22px}.idea summary{list-style:none;display:inline-block;padding:9px 16px;border-radius:99px;background:rgba(217,169,184,.32);font:600 14px var(--sys);color:var(--bordo);cursor:pointer}.idea summary::-webkit-details-marker{display:none}.idea .ql{margin-top:12px}
+.dice{align-self:center;display:inline-flex;align-items:center;gap:8px;margin:18px 0 0;padding:11px 20px;border:0;border-radius:99px;background:rgba(217,169,184,.32);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);color:var(--bordo);font:600 15px var(--sys);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 0 0 .5px rgba(64,21,34,.14),0 8px 20px -10px rgba(64,21,34,.45)}.dice:active svg{transform:rotate(90deg)}.dice svg{transition:transform .3s}.idea{display:inline-block;margin-top:18px}
+.go{width:200px;height:56px;border:0;border-radius:99px;background:var(--bordo);color:var(--ivory);font:600 17px var(--sys);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 12px 28px -12px rgba(64,21,34,.7)}.go:active{transform:scale(.97)}
+.tq .q{font-size:30px;line-height:1.22}
+
+.back{position:absolute;bottom:28px;left:0;right:0;border:0;background:none;color:var(--bordo);font:500 15px var(--sys);opacity:.6}
+.cta{display:flex;gap:10px}#btn{flex:1 1 auto;width:auto;min-width:0}#prev{width:auto!important;flex:0 0 auto!important}#prev{flex:0 0 auto;height:56px;padding:0 22px;border:0;border-radius:99px;background:rgba(217,169,184,.4);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);color:var(--bordo);font:600 16px var(--sys);display:flex;align-items:center;gap:4px}#prev[disabled]{display:none}
+.rl{height:46px;padding:0 20px;border:1.5px solid rgba(64,21,34,.4);border-radius:99px;background:rgba(217,169,184,.2);color:var(--bordo);font:600 15px var(--sys)}.rl.on{background:var(--bordo);color:var(--ivory);border-color:var(--bordo)}.go[disabled]{opacity:.35}
+.st .stp{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-top:.5px solid rgba(64,21,34,.12);font:400 15px/1.4 var(--sys);color:rgba(64,21,34,.75)}.st .stp b{color:var(--bordo);font-weight:600}.st .stp span{flex:0 0 28px;height:28px;border-radius:99px;background:rgba(217,169,184,.45);color:var(--bordo);font:600 14px/28px var(--sys);text-align:center}
+.mv{width:100%;margin:18px 0 4px;background:rgba(255,255,255,.5);border-radius:18px;overflow:hidden}.mv div{display:flex;gap:12px;align-items:center;padding:13px 16px;text-align:left}.mv div+div{border-top:.5px solid rgba(64,21,34,.12)}.mv span{flex:0 0 30px;height:30px;border-radius:99px;background:rgba(217,169,184,.45);color:var(--bordo);font:600 15px/30px var(--sys);text-align:center}.mv p{margin:0;font:400 15px/1.35 var(--sys);color:rgba(64,21,34,.75)}.mv b{display:block;color:var(--bordo);font-weight:600}
+.warn{width:100%;margin:0 0 18px;padding:12px 16px;border-radius:16px;background:rgba(220,53,69,.1);box-shadow:0 0 0 1px rgba(220,53,69,.25);color:#c0283a;font:600 14px/1.35 var(--sys);text-align:left;display:flex;gap:10px;align-items:center;animation:wp 2s ease-in-out infinite}.warn i{flex:0 0 22px;height:22px;border-radius:99px;background:#dc3545;color:#fff;font:700 13px/22px var(--sys);text-align:center;font-style:normal}@keyframes wp{0%,100%{box-shadow:0 0 0 1px rgba(220,53,69,.25)}50%{box-shadow:0 0 0 4px rgba(220,53,69,.12)}}
+.tb{position:fixed;top:14px;z-index:5;height:36px;padding:0 14px;border:0;border-radius:99px;display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.45);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 0 0 .5px rgba(64,21,34,.08);color:var(--bordo);font:600 13px var(--sys);opacity:.7;transition:transform .15s}.tb:active,.sp:active{transform:scale(.95)}.tb.l{left:16px}.tb.r{right:16px}
+.sp{align-self:center;height:44px;padding:0 18px;border:0;border-radius:99px;display:inline-flex;align-items:center;gap:8px;background:rgba(217,169,184,.32);color:var(--bordo);font:600 15px var(--sys);transition:transform .15s}
+.cap{font:400 15px/1.4 var(--sys);color:rgba(64,21,34,.6);margin-top:10px}
+.idea summary.sp{display:inline-flex}
+.rst{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:5;border:0;background:none;color:var(--bordo);opacity:.22;font:500 11px var(--sys);padding:8px 12px}.rst[data-a]{opacity:.7}
+[hidden]{display:none!important}
+</style><script>function ev(){}</script>
+</head><body><div class="wrap">
+<div class="top"><img class="logo" src="/basvuru/logo.svg" alt="Girl Talk"><span class="meta" id="meta"></span></div>
+<div id="app" style="flex:1;display:flex;flex-direction:column"></div></div>
+<div class="cta" id="cta"><button id="prev" aria-label="Previous question"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>Back</button><button id="btn"></button></div>
+<script>
+// Event times (Europe/Istanbul). Format [word|gloss] = tap-to-reveal meaning (A2 only).
+const DAY="2026-12-24",T={close:"20:55",talk:"21:15",mingle:"21:50",end:"22:30"},ROUNDS=7,TALK=240,CHANGE=30;
+const Q=[
+["Do you believe in [vision boards|hayal panosu]? Have you ever made one? If you made one for 2027, what is one thing you would put on it?","Do you believe in vision boards? Have you ever made one? If you made one for 2027, what is one thing you would put on it?"],
+["People say: “Who you are with on [New Year's Eve|yılbaşı gecesi], you are with all year.” Do you believe it?","Do you have a New Year's superstition? Red underwear, pomegranate, anything?"],
+["New Year's [superstitions|batıl inançlar]: eating 12 [grapes|üzüm] under the table, red [underwear|iç çamaşırı], breaking a [pomegranate|nar]… Have you tried one? Will you try one this year?","New Year's superstitions: eating 12 grapes under the table, red underwear, breaking a pomegranate… Have you tried one? Will you try one this year?"],
+["How do you like to spend [New Year's Eve|yılbaşı gecesi]: at home or out? What are your plans this year?","How do you like to spend New Year's Eve: at home or out? What are your plans this year?"],
+["If you could afford it, would you buy this 1,249,000 TL Hermès bag at A101?","If you could afford it, would you buy this 1,249,000 TL Hermès bag at A101?"],
+["What was your most-played song of 2026 on Spotify or YouTube Music? Who was your top artist?","What was your most-played song of 2026 on Spotify or YouTube Music? Who was your top artist? Any surprises?"],
+["Where do you want to travel in 2027? What will you do there?","Which place is going on your board, and what does your perfect day there look like?"],
+["What is the best thing you bought in 2026? Was it [worth|değmek] it?","What is the best thing you bought in 2026? Was it worth it?"],
+["Something went [viral|çok popüler olmak] in 2026 and everyone loved it, but you didn't try it or didn't like it. What was it?","Something went viral in 2026 and everyone loved it, but you didn't try it or didn't like it. What was it?"],
+["What is the most [overrated|abartılan] place in İzmir, or the most [underrated|hak ettiği değeri görmeyen]? Why?","What is the most overrated place in İzmir, or the most underrated? Why?"],
+["What gives you the [ick|bir anda soğumak]? Tell us a funny one!","The ick: what instantly turns you off someone? Funniest example you know?"],
+["Your [hot take|çoğu kişinin karşı çıkacağı fikir]: an idea most people disagree with, but you believe in. Why?","What's your hot take? Something most people disagree with, but you truly believe."],
+["Can an [ex|eski sevgili] become your [next|yeni sevgili]? Why or why not?","Can an ex become your next? Why or why not?"],
+["What is a [green flag|iyi işaret] that makes you like someone [instantly|hemen]?","What is a green flag that makes you like someone instantly?"],
+["What is one thing you did in 2026 that you will never do again?","What's one thing you did in 2026 that you'll never do again?"],
+["What are you [leaving behind|geride bırakmak] in 2026: a habit, a fear, or a type of person?","What are you leaving behind in 2026: a habit, a fear, or a type of person?"],
+["Which [era|dönem] are you entering in 2027? [Soft era|sakin dönem], [healing era|iyileşme dönemi]…? Why?","Which era are you entering in 2027: soft, healing, villain, rich girl…? Why?"],
+["What is the most [delulu|hayalperest] thing you believed this year?","What is the most delulu thing you believed this year?"],
+["What is the best advice you got this year?","What is the best advice you got this year?"],
+["What was the best place you went to in İzmir in 2026? Why?","What was the best place you discovered in İzmir in 2026, and what made it special?"],
+["What skill would make you [proud|gurur duymak] in 2027? Where did the idea come from?","What skill would make you proud in 2027? Where did the idea come from?"],
+["What do you want to do more of in 2027, just for you?","What does taking care of yourself look like for you in 2027?"],
+["A [compliment|iltifat] that stayed with you: what was it?","A compliment that stayed with you: what was it?"],
+["Big Turkish wedding, simple nikah, or something else? What is your dream wedding?","Big Turkish wedding, a simple nikah, or another culture's style: what feels right to you, and why?"],
+["Who or what [inspires|ilham vermek] you, and why?","Who's someone whose life makes you think “I want that energy”?"]];
+const LAST=["Choose one word for your 2027. Then say one nice thing to the girl on your right. 🤍","Your 2027 word, and one wish for each girl at your table. 🤍"];
+const AW=[
+["manifesting","2026 is almost over. What do you think about [manifesting|istediğini düşünerek hayatına çekmek] now?","Does it really work?","Something you [manifested|hayatına çektiğin]","Do you write your goals down?"],
+["luck","2026 is almost over. What do you think about luck now?","Your luckiest moment this year","Do you make your own luck?","Are you a lucky person?"],
+["karma","2026 is almost over. What do you think about [karma|ne ekersen onu biçersin] now?","Did karma ever surprise you?","Good karma: what do you do for it?","Do you believe [what goes around comes around|ne ekersen onu biçersin]?"],
+["red flags","2026 is almost over. What do you think about [red flags|tehlike işareti] now?","Your biggest red flag in people","A red flag you [ignored|görmezden gelmek] once","Red flags in friends, not only dates"],
+["money","2026 is almost over. What do you think about money now?","Saving or spending?","A money habit you want in 2027","Talking about money: easy or hard?"],
+["astrology","2026 is almost over. What do you think about [astrology|astroloji] now?","Your sign: true or not?","Do you check [compatibility|uyum]?","The most 'typical' sign you know"],
+["soulmates","2026 is almost over. What do you think about [soulmates|ruh eşi] now?","Do you believe in soulmates?","Can a friend be a soulmate?","One person or many?"],
+["situationships","2026 is almost over. What do you think about [situationships|adı konmamış ilişki] now?","Why are they so common now?","Would you be in one?","[Labels|ilişkiye isim koymak]: needed or not?"],
+["relationships","2026 is almost over. What do you think about relationships now?","Friendship, love or family","Dating today: easy or hard?","What matters most to you"],
+["self-love","2026 is almost over. What do you think about [self-love|kendini sevmek] now?","What it means to you","Is self-love easy for you?","Self-love or [selfish|bencil]?"],
+["love languages","2026 is almost over. What do you think about [love languages|sevgi dilleri] now?","Words, time, gifts, touch or help: which is yours?","Do you give love the same way you want it?","Love languages with friends and family"],
+["being single","2026 is almost over. What do you think about being single now?","Best part of being single","Single by choice?","What people get wrong about it"]];
+const $=id=>document.getElementById(id),app=$("app"),btn=$("btn"),cta=$("cta"),meta=$("meta");
+const P=new URLSearchParams(location.search);
+let lv=0,qi=P.has("q")?+P.get("q"):+(localStorage.gtQ||0),mode="";
+const fmt=(s,a2)=>s.replace(/\[([^|\]]+)\|([^\]]+)\]/g,(m,w,g)=>a2?`<span class="w">${w}<span class="g">${g}</span></span>`:w);
+document.addEventListener("click",e=>{const w=e.target.closest(".w");document.querySelectorAll(".w.open").forEach(x=>x!==w&&x.classList.remove("open"));if(w){w.classList.toggle("open");if(w.classList.contains("open"))ev("kelime_acildi",{kelime:w.firstChild.textContent,soru:qi+1})}});
+function now(){ // Istanbul time in seconds since midnight; ?t=21:20 for testing
+ const p=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).formatToParts(new Date()),o={};p.forEach(x=>o[x.type]=x.value);
+ return{d:`${o.year}-${o.month}-${o.day}`,s:(+o.hour%24)*3600+o.minute*60+ +o.second}}
+const sec=t=>{const[h,m]=t.split(":");return h*3600+m*60};
+function seg(){return`<div class="segc"><button data-l="0" class="${lv?"":"on"}">A2–B1</button><button data-l="1" class="${lv?"on":""}">B2+</button></div>`}
+function table(last){if(!last&&qi>=Q.length)return done();
+ const txt=last?LAST[lv]:Q[qi%Q.length][lv],lab=last?"Last question":`Question ${qi+1}`;
+ app.innerHTML=`<button class="tb r to11" onclick="go11()">1:1 chats</button><div class="glass tq" style="margin:auto 0">${lab?`<div class="n">${lab}</div>`:""}<div class="q"${txt.length>110?' style="font-size:23px"':""}>${fmt(txt,!lv)}</div>${txt.includes("A101")?`<img src="hermes.jpg" alt="" style="width:100%;max-height:42vh;object-fit:cover;border-radius:18px;margin-top:16px">`:""}</div>`;
+ meta.textContent="";cta.hidden=!!last;document.getElementById("prev").disabled=qi<1;window.hT=true;document.querySelector(".top").style.visibility=hT?"hidden":"";btn.textContent="Next question";
+ app.querySelectorAll(".segc button").forEach(b=>b.onclick=()=>{lv=+b.dataset.l;localStorage.gtLv=lv;table(last)});}
+btn.onclick=()=>{qi++;localStorage.gtQ=qi;ev("soru_goruldu",{soru:qi+1});if(qi>=Q.length){done();return}table(false);scrollTo(0,0)}
+document.getElementById("prev").onclick=()=>{if(qi>0){ev("geri_tiklandi",{soru:qi+1});qi--;localStorage.gtQ=qi;table(false)}};
+function done(){if(mode!=="d")ev("sorular_bitti");mode="d";window.hT=true;document.querySelector(".top").style.visibility="hidden";cta.hidden=true;app.innerHTML=`<button class="tb r to11" onclick="go11()">1:1 chats</button><div class="glass c na" style="margin:auto 0"><div class="big">That's all the questions 🤍</div><div class="sub">Soon, after a short break, we'll start one-on-one chats.</div><button class="sp" style="margin-top:20px" onclick="qi=Q.length-1;localStorage.gtQ=qi;mode='';tick()"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>Back to questions</button></div>`};
+function ring(left,total,z=220){const h=z/2,r=h-10,c=2*Math.PI*r,f=left/total;const m=Math.floor(left/60),s=String(left%60).padStart(2,"0");
+ return`<div class="ring" style="width:${z}px;height:${z}px"><svg width="${z}" height="${z}"><circle cx="${h}" cy="${h}" r="${r}" fill="none" stroke="rgba(64,21,34,.1)" stroke-width="9"/><circle cx="${h}" cy="${h}" r="${r}" fill="none" stroke="#401522" stroke-width="9" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c*(1-f)}"/></svg><div class="t" style="font-size:${z/4}px">${m}:${s}</div></div>`}
+let ov={};function roll(e){e.stopPropagation();const r=curR;let i;do{i=Math.floor(Math.random()*AW.length)}while(i===(ov[r]??r%AW.length));ov[r]=i;mode="";tick()}let curR=0;
+function pick(el,r){localStorage.gtRole=r;document.querySelectorAll(".rl").forEach(x=>x.classList.toggle("on",x===el));document.getElementById("gob").disabled=false}
+function go11(){mode="r";window.hT=true;setTimeout(()=>{app.insertAdjacentHTML("afterbegin",`<button class="tb l" onclick="mode='';tick()"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>Questions</button>`)},0);cta.hidden=true;app.innerHTML=`<div class="glass c na" style="margin:auto 0"><div class="big">One-on-one chats</div><div class="mv" style="margin:18px 0 14px"><div><span>1</span><p><b>Talk in pairs</b>Sit face to face with one partner.</p></div><div><span>2</span><p><b>When time is up</b>One side moves to the next seat. The other side stays.</p></div></div><div class="warn"><i>!</i><span>Please wait for our signal. Everyone taps Start at the same time.</span></div><button class="go" id="gob" onclick="ev('bire_bir_basladi');localStorage.gt11=now().s;mode='';tick()">Start</button></div>`}
+function tick(){if(localStorage.gt11)window.hT=true;if(mode!=="w")document.querySelector(".top").style.visibility=window.hT?"hidden":"";
+ const n=now(),s=n.s,f=P.get("m");
+ if(P.get("k")==="gt26")localStorage.gtK=1;
+ if((n.d>DAY||(n.d===DAY&&s>=sec("22:45")))&&!localStorage.gtK){if(mode!=="z"){mode="z";cta.hidden=true;window.hT=true;document.querySelector(".top").style.visibility="hidden";app.innerHTML=`<div class="glass c na" style="margin:auto 0"><div class="big">This page is closed</div><div class="sub">Thank you for tonight 🤍<br>See you at the next Girl Talk.</div></div>`}return}
+ if(n.d<DAY&&!f){if(mode!=="t"){mode="t";table(false)}return}
+ if(!localStorage.gtGo&&!P.has("go")){if(mode!=="w"){mode="w";cta.hidden=true;meta.textContent="";document.querySelector(".top").style.visibility="hidden";app.innerHTML=`<div class="glass na st" style="margin:auto 0"><div class="n">Tonight</div><div class="big" style="text-align:left;margin:6px 0 20px">Ready to talk?</div><div class="stp"><span>1</span><div><b>Table questions</b><br>Talk with the girls at your table.</div></div><div class="stp"><span>2</span><div><b>One-on-one chats</b><br>A new partner every few minutes.</div></div><button class="go" style="width:100%;margin-top:24px" onclick="ev('soru_goruldu',{soru:1});localStorage.gtGo=1;mode='';tick()">Start</button></div>`}return}
+ if(mode==="r"||mode==="d")return;
+ if(!localStorage.gt11){if(mode!=="t"){mode="t";table(false)}return}
+ if(!localStorage.gt11){if(mode!=="l"){mode="l";table(true)}return}
+ mode="x";cta.hidden=true;document.querySelectorAll(".to11").forEach(e=>e.remove());
+ if(false){meta.textContent="";app.innerHTML=`<div class="glass pinkc c na"><div class="n" style="color:var(--bordo)">Last 10 minutes</div><div class="big">Free talk time</div><div class="sub">Talk to anyone you'd like 🤍</div></div>`;return}
+ const e=Math.max(0,s-(+localStorage.gt11)),r=Math.floor(e/(TALK+CHANGE)),k=e%(TALK+CHANGE);curR=r;const tp=AW[r%AW.length];
+ meta.textContent="One-on-one";
+ if(k<TALK)app.innerHTML=`<button class="rst" onclick="if(this.dataset.a){ev('restart');localStorage.removeItem('gt11');go11()}else{this.dataset.a=1;this.textContent='Tap again to restart';setTimeout(()=>{delete this.dataset.a;this.textContent='Restart'},3000)}">Restart</button><div class="glass c na">${ring(TALK-k,TALK,150)}<div class="n" style="margin:20px 0 6px">Topic</div><div class="big" style="font-size:27px;line-height:1.22">${fmt(tp[1],true)}</div><div class="cap">Or talk about anything you like.</div><details class="idea" ontoggle="if(this.open)ev('fikir_acildi',{konu:'${tp[0]}'})"><summary class="sp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>Need an idea?</summary><div class="ql">${tp.slice(2).map(x=>`<div>${fmt(x,true)}</div>`).join("")}</div></details></div>`;
+ else app.innerHTML=`<div class="glass pinkc c na" style="flex:0 0 auto;margin:auto 0;min-height:0">${ring(TALK+CHANGE-k,CHANGE,120)}<div class="big" style="margin-top:18px">Time to switch</div><div class="mv"><div><span>→</span><p><b>Moving side</b>Move to the next seat.</p></div><div><span>↩</span><p><b>End of the row?</b>Go to the other end.</p></div><div><span>•</span><p><b>Other side</b>Stay in your seat.</p></div></div></div>`;
+}
+tick();if(P.has("i"))document.querySelector(".idea")?.setAttribute("open","");if(P.has("g"))document.querySelector(".w")?.click();setInterval(()=>{if(!document.querySelector(".w.open")&&!document.querySelector(".idea[open]"))tick();else{const t=document.querySelector(".ring .t");if(t){const n=now(),e=n.s-(+localStorage.gt11),k=e%(TALK+CHANGE);if(k>=TALK)tick();else t.textContent=Math.floor((TALK-k)/60)+":"+String((TALK-k)%60).padStart(2,"0")}}},1000);
+</script></body></html>
