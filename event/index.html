@@ -312,7 +312,7 @@ nmIn.addEventListener("blur",()=>{nmErr.hidden=!nmIn.value.trim()||nameOk();});
 nmIn.addEventListener("input",()=>{if(!nmErr.hidden&&nameOk())nmErr.hidden=true;ready();});
 let doneName="",booked=false;function done(n){n=String(n||"");n=n.charAt(0).toLocaleUpperCase("tr")+n.slice(1);doneName=n;document.getElementById("doneT").textContent=T[L][booked?"doneTB":"doneT"](n);document.getElementById("done").style.display="flex";}
 // SAYAÇ ELLE: sadece Aybüke sohbette sayı verince değişir. count = kişi sayısı, ini = gerçek baş harfler (en az 3), full = kontenjan doldu.
-const MANUAL={count:3,cap:16,full:false,ini:["S","M","B"]};
+const MANUAL={count:4,cap:16,full:false,ini:["S","M","B"]};
 function load(){st={count:MANUAL.count,cap:MANUAL.cap,full:MANUAL.full,last:0,ini:MANUAL.ini.slice(0,3)};paint();}
 form.addEventListener("submit",async e=>{e.preventDefault();err.textContent="";
  if(st.full||busy)return;if(!nameOk()){nmErr.hidden=false;nmIn.focus();return;}
